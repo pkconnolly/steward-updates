@@ -3,6 +3,25 @@
     <channel>
         <title>Sherpa</title>
         <item>
+            <title>1.1</title>
+            <pubDate>Sun, 13 Dec 2026 18:55:20 -0500</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Sherpa 1.1</h2>
+<ul>
+<li>A new Home page shows what needs you in one place.</li>
+<li>A new look: clearer titles, and colors and symbols that show status.</li>
+<li>Sherpa has its own icon, and its name at the top of the sidebar.</li>
+<li>Every task is laid out the same way, with Done and Not now at the bottom.</li>
+<li>The restart task shows when the Mac last restarted.</li>
+<li>The menu bar menu brings Sherpa to the front.</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/pkconnolly/sherpa-updates/main/releases/Sherpa-1.1.zip" length="1850859" type="application/octet-stream" sparkle:edSignature="XgQISmhUfwC5v9+WzMgrhJ3Q91Db4e1ssngrGnLj83djk24UDfOdR9S48Ftq0YPmqZ0fg9EqsizWPmJPyUz1Ag=="/>
+        </item>
+        <item>
             <title>1.0</title>
             <pubDate>Sun, 13 Dec 2026 15:07:25 -0500</pubDate>
             <sparkle:version>1</sparkle:version>
