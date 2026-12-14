@@ -3,6 +3,21 @@
     <channel>
         <title>Sherpa</title>
         <item>
+            <title>1.3</title>
+            <pubDate>Sun, 13 Dec 2026 22:42:23 -0500</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Steward 1.3</h2>
+<ul>
+<li>When Health Check finds nothing that needs help, its card on the Home page turns green for the rest of the day.</li>
+<li>The welcome steps say what Steward reminds you about.</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/pkconnolly/steward-updates/main/releases/Steward-1.3.zip" length="1856502" type="application/octet-stream" sparkle:edSignature="94+RpC0ZoJFMyxaOIP8tTrXZBYmRQnqsmaRMDoFexaB6mzxMGOPctf7IuQVWZQkLcgxckdjgWTZ8X6N5x6LRAA=="/>
+        </item>
+        <item>
             <title>1.2</title>
             <pubDate>Sun, 13 Dec 2026 21:39:07 -0500</pubDate>
             <sparkle:version>3</sparkle:version>
@@ -16,7 +31,7 @@
 <li>Messages such as "Sherpa will remind you later" go away by themselves.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/pkconnolly/sherpa-updates/main/releases/Steward-1.2.zip" length="1853770" type="application/octet-stream" sparkle:edSignature="XD+UWI+yetcD9asINoV3IZi5u5kxHUMvfGfDzKCedJeiJGJ1oGVGZDALgOzk+GLnHC8JGIrLgzTQx9vf18sXBg=="/>
+            <enclosure url="https://raw.githubusercontent.com/pkconnolly/steward-updates/main/releases/Steward-1.2.zip" length="1853770" type="application/octet-stream" sparkle:edSignature="XD+UWI+yetcD9asINoV3IZi5u5kxHUMvfGfDzKCedJeiJGJ1oGVGZDALgOzk+GLnHC8JGIrLgzTQx9vf18sXBg=="/>
         </item>
         <item>
             <title>1.1</title>
@@ -35,18 +50,7 @@
 <li>The menu bar menu brings Sherpa to the front.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/pkconnolly/sherpa-updates/main/releases/Sherpa-1.1.zip" length="1850859" type="application/octet-stream" sparkle:edSignature="XgQISmhUfwC5v9+WzMgrhJ3Q91Db4e1ssngrGnLj83djk24UDfOdR9S48Ftq0YPmqZ0fg9EqsizWPmJPyUz1Ag=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Sun, 13 Dec 2026 15:07:25 -0500</pubDate>
-            <sparkle:version>1</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<p>Sherpa 1.0</p>
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/pkconnolly/sherpa-updates/main/releases/Sherpa-1.0.zip" length="1517957" type="application/octet-stream" sparkle:edSignature="bpVoF2S5n2X/U5rMLWj4f2OXGk9N8vQq9Z/5g0NA1uvRNXtanRWIj7UFmUrR3TyK0AIl2CkSlDgyuRxBibzABw=="/>
+            <enclosure url="https://raw.githubusercontent.com/pkconnolly/steward-updates/main/releases/Sherpa-1.1.zip" length="1850859" type="application/octet-stream" sparkle:edSignature="XgQISmhUfwC5v9+WzMgrhJ3Q91Db4e1ssngrGnLj83djk24UDfOdR9S48Ftq0YPmqZ0fg9EqsizWPmJPyUz1Ag=="/>
         </item>
     </channel>
 </rss>
