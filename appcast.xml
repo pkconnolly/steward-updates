@@ -3,6 +3,22 @@
     <channel>
         <title>Sherpa</title>
         <item>
+            <title>1.2</title>
+            <pubDate>Sun, 13 Dec 2026 21:39:07 -0500</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Steward 1.2</h2>
+<p>Sherpa is now called Steward. It starts fresh, with the welcome steps.</p>
+<ul>
+<li>Am I Okay? is now called Health Check.</li>
+<li>Messages such as "Sherpa will remind you later" go away by themselves.</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/pkconnolly/sherpa-updates/main/releases/Steward-1.2.zip" length="1853770" type="application/octet-stream" sparkle:edSignature="XD+UWI+yetcD9asINoV3IZi5u5kxHUMvfGfDzKCedJeiJGJ1oGVGZDALgOzk+GLnHC8JGIrLgzTQx9vf18sXBg=="/>
+        </item>
+        <item>
             <title>1.1</title>
             <pubDate>Sun, 13 Dec 2026 18:55:20 -0500</pubDate>
             <sparkle:version>2</sparkle:version>
